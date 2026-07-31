@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lightio/lightio.vcxproj" Id="ee4fe6d6-0f35-45eb-a124-3486455adc95" />
+  <Project Path="spinnerio/spinnerio.vcxproj" Id="849cade5-cfb7-42a5-af4d-fe00c7b39bf8" />
+  <Project Path="teamplayio/teamplayio.vcxproj" Id="1b417003-0a85-4b15-8580-6d800c847210" />
+</Solution>

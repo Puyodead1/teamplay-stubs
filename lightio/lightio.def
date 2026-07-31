@@ -1,0 +1,14 @@
+LIBRARY lightio
+EXPORTS
+    LightInit
+    LightShutdown
+    LightGetLightBoardCount
+    LightSetPortLengths
+    LightPlay
+    LightStop
+    LightPause
+    LightResume
+    LightStopAll
+    LightPauseAll
+    LightResumeAll
+    LightVersion

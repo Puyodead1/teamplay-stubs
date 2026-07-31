@@ -1,0 +1,10 @@
+LIBRARY spinnerio
+EXPORTS
+	SpinnerInit
+	SpinnerShutdown
+	SpinnerGetCount
+	SpinnerGetCurrentValue
+	SpinnerGetAverageValue
+	SpinnerGetUsbPath
+	SpinnerSetDebugCounter
+	SpinnerForceReset
