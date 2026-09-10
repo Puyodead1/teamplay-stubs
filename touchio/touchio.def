@@ -1,0 +1,7 @@
+LIBRARY touchio
+EXPORTS
+    TouchInit
+    TouchShutdown
+    TouchGetCount
+    TouchGetPosition
+    TouchGetUsbPath

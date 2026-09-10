@@ -1,0 +1,11 @@
+LIBRARY linkio
+EXPORTS
+    Link_Init
+	Link_Shutdown
+	Link_GetLinkedCount
+	Link_GetLinkedInfo
+	Link_GetLeadIP
+	Link_SendMessageAll
+	Link_SendMessage
+	Link_GetMessage
+	Link_GetStatus

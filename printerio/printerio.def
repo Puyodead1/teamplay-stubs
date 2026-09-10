@@ -1,0 +1,21 @@
+LIBRARY printerio
+EXPORTS
+    PrinterInit
+    PrinterSetFlags
+    PrinterPrint
+    PrinterShutdown
+    PrinterGetPrinterCount
+    PrinterGetPrinterType
+    PrinterGetSerialNumber
+    PrinterGetPrintsRemaining
+    PrinterGetPrinterResolution
+    PrinterGetPrintStatus
+    PrinterGetStatusText
+    PrinterGetHeadCount
+    PrinterGetHeadStatus
+    PrinterGetHeadStatusText
+    PrinterGetHeadPrintsRemaining
+    PrinterGetHeadMediaInfo
+    PrinterGetHeadWidth
+    PrinterGetHeadHeight
+    PrinterHeadPrint

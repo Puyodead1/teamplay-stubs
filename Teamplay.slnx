@@ -3,7 +3,18 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="camio/camio.vcxproj" Id="49c114bd-f675-4fe5-9505-297dfd11871f" />
+  <Project Path="dbio/dbio.vcxproj" Id="67d653f8-1535-4aec-b982-614581a54c48" />
   <Project Path="lightio/lightio.vcxproj" Id="ee4fe6d6-0f35-45eb-a124-3486455adc95" />
+  <Project Path="linkio/linkio.vcxproj" Id="fe0b7856-a7b0-4e5c-bb32-9c5fc33d2bef" />
+  <Project Path="OpenCVCamTest/OpenCVCamTest.vcxproj" Id="9dfca090-2479-49da-8ae3-74e655e0cb60" />
+  <Project Path="pololuio/pololuio.vcxproj" Id="3d711e88-d1d1-45ce-ba52-5cde4623acc8" />
+  <Project Path="printerio/printerio.vcxproj" Id="a05f8b93-e047-49d8-8925-8b01ce7bd9b2" />
   <Project Path="spinnerio/spinnerio.vcxproj" Id="849cade5-cfb7-42a5-af4d-fe00c7b39bf8" />
   <Project Path="teamplayio/teamplayio.vcxproj" Id="1b417003-0a85-4b15-8580-6d800c847210" />
+  <Project Path="touchio/touchio.vcxproj" Id="51d40396-ea37-494c-9bca-acacaad127c2" />
+  <Project Path="wheelio/wheelio.vcxproj" Id="bd005383-5383-41c1-87d6-46f1aa05ca6e" />
 </Solution>

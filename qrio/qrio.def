@@ -1,0 +1,5 @@
+LIBRARY qrio
+EXPORTS
+    QrInit
+    QrShutdown
+    QrGetQrForUrl
